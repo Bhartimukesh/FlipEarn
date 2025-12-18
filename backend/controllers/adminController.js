@@ -187,7 +187,7 @@ export const changeCredential = async (req, res) => {
 
         await prisma.listing.update({
             where: { id: listingId },
-            data: { updatedCredetial: newCredential }
+            data: { isCredentialChanged:true }
         })
 
         return res.json({ message: "Credential changed successfully" })
